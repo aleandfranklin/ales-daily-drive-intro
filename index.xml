@@ -15,15 +15,15 @@
 
     <itunes:image href="https://aleandfranklin.github.io/ales-daily-drive-intro/cover.jpg" />
 
-    <lastBuildDate>Fri, 01 Jan 2027 18:05:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 16:51:22 +0000</lastBuildDate>
 
 
     <item>
-      <title><![CDATA[Daily Intro for January 01, 2027]]></title>
-      <description><![CDATA[Good morning Alejandra! Today is Friday, January 1. You’re not behind, you’re building. Keep going. Here’s your Daily Drive.]]></description>
-      <enclosure url="https://aleandfranklin.github.io/ales-daily-drive-intro/episodes/2027-01-01-intro.mp3" length="100460" type="audio/mpeg" />
-      <guid>https://aleandfranklin.github.io/ales-daily-drive-intro/episodes/2027-01-01-intro.mp3</guid>
-      <pubDate>Fri, 01 Jan 2027 18:05:01 +0000</pubDate>
+      <title><![CDATA[Daily Intro for January 02, 2027]]></title>
+      <description><![CDATA[Good morning Alejandra! Today is Saturday, January 2. Think of three things you're grateful for during your commute today. Here’s your Daily Drive.]]></description>
+      <enclosure url="https://aleandfranklin.github.io/ales-daily-drive-intro/episodes/2027-01-02-intro.mp3" length="100268" type="audio/mpeg" />
+      <guid>https://aleandfranklin.github.io/ales-daily-drive-intro/episodes/2027-01-02-intro.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 16:51:22 +0000</pubDate>
     </item>
 
   </channel>
